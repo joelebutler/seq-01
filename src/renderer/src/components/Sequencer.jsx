@@ -7,7 +7,7 @@ import AdjustmentKnob from './AdjustmentKnob.jsx'
 import GlobalKnob from './GlobalKnob.jsx'
 import Visualizer from './Visualizer.jsx'
 import { FaCircle } from 'react-icons/fa'
-import { FaCirclePlay, FaCircleUp, FaCircleStop, FaCirclePause, FaSquare } from 'react-icons/fa6'
+import { FaCirclePlay, FaCircleStop, FaCirclePause, FaSquare } from 'react-icons/fa6'
 import BeatRow from './BeatRow.jsx'
 import RecentSelection from './RecentSelection.jsx'
 import Metronome from './Metronome.jsx'
@@ -86,7 +86,7 @@ export function Sequencer() {
         stopped={stopped}
       />
       <div className="flex flex-row justify-between p-[20px] border-slate-900 border-b-[3px] mb-[10px]">
-        <h2>Michaeland SEQ-01</h2>
+        <h2>SEQ-01</h2>
         <h2>A sequencer by Joel Butler & Michael Vitale</h2>
       </div>
       <div

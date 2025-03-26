@@ -1,6 +1,12 @@
-# sequencer
+# SEQ-01 (GRIZZHACKS 2025 REUPLOAD)
 
-An Electron drum sequencer application with React
+> [!NOTE]
+> This is a reupload of the project from 2025 due to the deletion of the original repository.
+Project was made by [@joelebutler](https://github.com/joelebutler) and [@skel101](https://github.com/skel101).
+
+An Electron drum sequencer application with React.
+
+<img width="1440" alt="Image" src="./sequencer.png" />
 
 ## Recommended IDE Setup
 
